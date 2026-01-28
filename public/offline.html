@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Offline – Coffee PWA</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+      body {
+        font-family: system-ui, sans-serif;
+        padding: 2rem;
+        text-align: center;
+      }
+      button {
+        margin-top: 1.5rem;
+        padding: 0.75rem 1.5rem;
+        border-radius: 999px;
+        border: none;
+        background: #00704a;
+        color: #fff;
+        font-size: 1rem;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>You’re offline</h1>
+    <p>You can still browse cached content. We’ll reconnect when you’re back online.</p>
+    <button onclick="location.reload()">Try again</button>
+  </body>
+</html>

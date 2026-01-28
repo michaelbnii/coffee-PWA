@@ -1,0 +1,25 @@
+body {
+    font-family: system-ui, sans-serif;
+    margin: 0;
+    padding: 1rem;
+    background: #fafafa;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+button {
+    padding: 0.75rem 1.25rem;
+    background: #00704a;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
